@@ -3,13 +3,17 @@ import { Link } from "react-router-dom";
 export default function Home() {
   return (
     <div className="container">
-      <div className="card">
-        <h1>Hi, I'm Winshley T. Lavador 👋</h1>
-        <p style={{ margin: "1rem 0" }}>
-          3rd-Year BSIT Student at Cebu Technological University - Danao Campus | Aspiring Full-Stack Developer & Student Leader.
+      <div className="hero-card">
+        <div className="hero-circle"></div>
+        <p className="hero-greeting">Hello, I am</p>
+        <h1 className="hero-name">Winshley T. Lavador</h1>
+        <p className="hero-role">Third-Year Information Technology Student</p>
+        <hr className="hero-divider" />
+        <p className="hero-bio">
+          I am pursuing a Bachelor of Science in Information Technology at Cebu Technological University - Danao Campus. I enjoy building practical web and desktop systems, solving problems, and designing clean user interfaces.
         </p>
-        <Link to="/projects">
-          <button className="btn">View My Projects</button>
+        <Link to="/projects" className="hero-link">
+          View my Projects
         </Link>
       </div>
     </div>
